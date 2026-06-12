@@ -1,0 +1,143 @@
+{
+  "source": {
+    "url": "https://www.karolpachecoarquitetura.com.br/",
+    "auditedAt": "2026-06-12",
+    "method": "Leitura publica do front-end da pagina inicial"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "target": "home"
+    },
+    {
+      "label": "Projetos",
+      "target": "projetos"
+    },
+    {
+      "label": "Servicos",
+      "target": "servicos"
+    }
+  ],
+  "hero": {
+    "detectedText": [],
+    "notes": "Nao foi identificado H1 textual claro na extracao. A primeira dobra parece depender de imagens/logotipo antes da secao Sobre.",
+    "recommendedRole": "Apresentar posicionamento premium, especialidade e CTA principal para reuniao."
+  },
+  "sobre": {
+    "heading": "Quem sou eu?",
+    "person": "Karol Pacheco",
+    "credentials": [
+      "Arquiteta e Urbanista pela Unifil",
+      "Graduanda em Engenharia Civil pela UEL"
+    ],
+    "contentSummary": "Apresentacao pessoal com foco em transformar sonhos em realidade e atuar em projetos arquitetonicos, interiores, legalizacao junto a prefeitura e apoio ao processo de construcao."
+  },
+  "projetos": [
+    {
+      "title": "Revitalizacao no Estadio do cafe",
+      "type": "Estudo urbano / arquitetura publica",
+      "contentSummary": "Anteprojeto de reformulacao do Estadio do Cafe, com nova organizacao de setores, fluxos, fechamentos e cobertura em membrana de PTFE para preservar legado e modernizar a experiencia."
+    },
+    {
+      "title": "Suite mendonca",
+      "type": "Interiores residenciais",
+      "contentSummary": "Suite que combina classico e contemporaneo, com marmore, detalhes dourados, forro trabalhado, cortina ampla, frisos verticais, LED e linho."
+    },
+    {
+      "title": "quarto sofia",
+      "type": "Interiores infantis",
+      "contentSummary": "Quarto infantil com linguagem classica e contemporanea, tons rosados, arcos nos armarios, desenhos florais, estofados, lustre de cristal, penteadeira e window seat."
+    },
+    {
+      "title": "Empreendimento Rogban",
+      "type": "Arquitetura comercial / fachada",
+      "contentSummary": "Empreendimento com linguagem futurista e parametrica, combinando folhas de vidro e envoltorio de pedra com formato angulado."
+    },
+    {
+      "title": "Empreendimento Alameda catuai",
+      "type": "Arquitetura comercial",
+      "contentSummary": "Projeto comercial contemporaneo em Santiago do Norte, pensado para amplitude e boa permeabilidade visual das vitrines."
+    },
+    {
+      "title": "Farmacia master farma",
+      "type": "Arquitetura comercial / fachada",
+      "contentSummary": "Projeto para farmacia com diretrizes de marca, paleta definida, meia parede e volumes na platibanda para valorizar iluminacao indireta e logomarca."
+    },
+    {
+      "title": "quarto de um palmeirense",
+      "type": "Interiores infantis / tematico",
+      "contentSummary": "Quarto tematico inspirado em futebol, com verde de gramado, elementos cilindricos, malha alusiva a rede do gol e painel expositor de chuteiras."
+    },
+    {
+      "title": "loja lurdinha",
+      "type": "Arquitetura comercial / interiores",
+      "contentSummary": "Loja que mescla rustico e contemporaneo com palha, madeira, terracota e formas arredondadas em portas, marquise e painel do caixa."
+    },
+    {
+      "title": "Apartamento vb",
+      "type": "Interiores residenciais",
+      "contentSummary": "Apartamento para jovem casal em Londrina, com otimizacao de espaco, layout funcional, azul naval, quadros e boiseries."
+    },
+    {
+      "title": "escritorio rm",
+      "type": "Interiores corporativos",
+      "contentSummary": "Escritorio de atmosfera elegante e misteriosa, com iluminacao trabalhada, marmore, couro nos estofados e tons monocromaticos."
+    }
+  ],
+  "servicos": {
+    "positioningSummary": "A secao comunica que a profissional entrega projeto arquitetonico estetico e funcional e tambem oferece suporte ao longo da construcao, documentacao, mao de obra e custos.",
+    "items": [
+      {
+        "heading": "nao sabe por onde comecar?",
+        "summary": "Entrada para clientes que precisam de direcao inicial para tirar o projeto do papel."
+      },
+      {
+        "heading": "teme que um projeto nao corresponda as suas expectativas?",
+        "summary": "Explica uma fase inicial com propostas de interiores, fachada, planta baixa e ajustes ate o cliente estar satisfeito antes da execucao."
+      },
+      {
+        "heading": "tem duvidas sobre a regularizacao junto a prefeitura?",
+        "summary": "Aborda exigencias de plano diretor, conformidade legal do projeto e regularizacao de imoveis construidos."
+      },
+      {
+        "heading": "nao conhece mao de obra especializada?",
+        "summary": "Menciona recomendacao de equipes para projetos complementares e execucao, incluindo estrutural, eletrico, hidrossanitario, ART, empreiteiro e demais profissionais."
+      },
+      {
+        "heading": "precifique sua obra antes de iniciar!",
+        "summary": "Defende o projeto como ferramenta para evitar erros, desperdicios e estimar investimento antes da obra."
+      }
+    ]
+  },
+  "depoimentos": {
+    "heading": "O que nossos clientes dizem sobre nos",
+    "items": [
+      {
+        "author": "Pedro Turner",
+        "summary": "Elogia transformacao da visao em realidade, atencao aos detalhes e dedicacao a qualidade."
+      },
+      {
+        "author": "Brian Silva",
+        "summary": "Elogia abordagem inovadora e compromisso com sustentabilidade."
+      },
+      {
+        "author": "Joao Paulo",
+        "summary": "Destaca profissionalismo, confianca, qualificacao e superacao de expectativas."
+      }
+    ]
+  },
+  "contato": {
+    "introSummary": "Convite para marcar uma reuniao sem compromisso para entender a necessidade do cliente.",
+    "formFields": [
+      "Qual seu nome?",
+      "Qual seu melhor e-mail?",
+      "Qual a ideia inicial do seu projeto?"
+    ],
+    "submitLabel": "Enviar",
+    "whatsappCta": "Clique aqui e fale comigo",
+    "socialLinks": [
+      "Facebook",
+      "Instagram"
+    ]
+  }
+}

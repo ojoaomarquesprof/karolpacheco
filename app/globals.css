@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-dark: #1f1411;
+  --brand-wine: #4b1113;
+  --brand-gold: #b78b48;
+  --brand-cream: #f6f0e6;
+  --brand-muted: #6f6258;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  min-height: 100vh;
+  background: var(--brand-cream);
+  color: var(--brand-dark);
+  text-rendering: geometricPrecision;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--brand-wine);
+  color: var(--brand-cream);
+}
+
+/* Scrollbar Personalizada Premium */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--brand-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--brand-dark);
+  border: 2px solid var(--brand-cream);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-wine);
+}
+
+@layer base {
+  a,
+  button,
+  input,
+  select,
+  textarea {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold focus-visible:ring-offset-2 focus-visible:ring-offset-brand-cream;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.28em] text-brand-gold;
+  }
+
+  /* Padrão fino de grade arquitetônica */
+  .grid-pattern {
+    background-size: 40px 40px;
+    background-image: 
+      linear-gradient(to right, rgba(183, 139, 72, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(183, 139, 72, 0.04) 1px, transparent 1px);
+  }
+
+  /* Seta dourada premium customizada para o select */
+  .select-custom-arrow {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23b78b48' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 1rem center;
+    background-size: 1.25rem 1.25rem;
+    background-repeat: no-repeat;
+    padding-right: 2.75rem;
+  }
+}

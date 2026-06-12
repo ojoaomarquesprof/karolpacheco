@@ -1,0 +1,1735 @@
+{
+  "sourceUrl": "https://www.karolpachecoarquitetura.com.br/",
+  "generatedAt": "2026-06-12T13:36:43.925Z",
+  "totalFoundInHtml": 170,
+  "totalDownloaded": 170,
+  "assets": [
+    {
+      "fileName": "001-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-6d9b101d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=530,fit=crop,q=95/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 14084,
+      "foundIn": [
+        "img[src]"
+      ]
+    },
+    {
+      "fileName": "002-imagem-do-whatsapp-de-2024-06-10-a-s-21-45-19-205c8491-yg29lag1opf2kjpp-e90198f7.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.45.19_205c8491-Yg29lag1oPf2kJPp.jpg",
+      "probableType": "hero",
+      "contentType": "image/avif",
+      "bytes": 189268,
+      "foundIn": [
+        "img[src]"
+      ]
+    },
+    {
+      "fileName": "003-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-d138f19b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "hero",
+      "contentType": "image/avif",
+      "bytes": 103251,
+      "foundIn": [
+        "img[src]"
+      ]
+    },
+    {
+      "fileName": "004-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-8f94b6bc.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "hero",
+      "contentType": "image/avif",
+      "bytes": 180717,
+      "foundIn": [
+        "img[src]"
+      ]
+    },
+    {
+      "fileName": "005-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-18-e6b37ca0-a0xvnw2e3vsygajq-fdf04f5d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.18_e6b37ca0-A0xVNW2e3vsyGajq.jpg",
+      "probableType": "hero",
+      "contentType": "image/avif",
+      "bytes": 108895,
+      "foundIn": [
+        "img[src]"
+      ]
+    },
+    {
+      "fileName": "006-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-37b2f7c0.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "hero",
+      "contentType": "image/avif",
+      "bytes": 134191,
+      "foundIn": [
+        "img[src]"
+      ]
+    },
+    {
+      "fileName": "007-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-61656e94.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=356,h=387,fit=crop,trim=440.4494382022472;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 21299,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "008-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-32da0ffc.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=391,fit=crop,trim=440.4494382022472;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 21579,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "009-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-de0d6ef6.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=783,fit=crop,trim=440.4494382022472;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 62456,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "010-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-71f7a9de.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=1027,fit=crop,trim=440.4494382022472;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 97361,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "011-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-9d6bee9d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1174,fit=crop,trim=440.4494382022472;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 124170,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "012-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-44f4d7e0.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=712,h=774,fit=crop,trim=440.4494382022472;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 63001,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "013-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-539cdb47.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=266,h=260,fit=crop,trim=557.3934837092731;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 12936,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "014-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-ba0f2497.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=352,fit=crop,trim=557.3934837092731;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 20949,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "015-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-8fca1679.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=704,fit=crop,trim=557.3934837092731;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 60811,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "016-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-36fe80d5.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=924,fit=crop,trim=557.3934837092731;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 95677,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "017-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-4a4cadc4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1056,fit=crop,trim=557.3934837092731;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 123078,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "018-imagem-do-whatsapp-de-2024-06-10-a-s-21-41-59-db597da1-amq4nxgkzqfk3elo-5dec449e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=532,h=520,fit=crop,trim=557.3934837092731;0;0;0/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.41.59_db597da1-AMq4nxgkZQFk3ELO.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 38117,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "019-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-2423f81b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 17202,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "020-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-85273696.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=248,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 8968,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "021-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-136a4b76.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=496,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 24665,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "022-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-85527e8c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=651,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 36142,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "023-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-eeb58b6d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=744,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 39015,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "024-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-96eff25b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 36142,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "025-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-68c1bccf.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 10286,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "026-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-2eb8dfc7.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 11575,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "027-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-bcb144f3.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 30709,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "028-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-30b2183b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 36142,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "029-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-45117daa.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 36142,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "030-captura-de-tela-2024-07-31-124237-m5kbv23bb2hzwv3e-56be5467.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-124237-m5Kbv23Bb2HZWV3E.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 28308,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "031-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-403850cd.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 19884,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "032-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-286e140c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=248,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 8841,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "033-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-9d0fbb0d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=496,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 29025,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "034-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-3d263b0c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=651,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 46975,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "035-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-901264e2.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=744,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 63233,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "036-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-09f7e570.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 71069,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "037-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-b4eb0d74.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 10407,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "038-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-1cef6934.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 12461,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "039-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-30601283.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 43207,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "040-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-839684f4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 78822,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "041-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-24c509ab.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 88613,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "042-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-08-432f8037-m7vkpmb8lrikwop4-35b2bf1e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.08_432f8037-m7VKpMB8LriKWOp4.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 36288,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "043-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-eb049770.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop,trim=0;335.3023909985935;0;74.26160337552743/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 21536,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "044-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-867a4c63.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=272,fit=crop,trim=0;335.3023909985935;0;74.26160337552743/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 12480,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "045-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-be3f2be3.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=544,fit=crop,trim=0;335.3023909985935;0;74.26160337552743/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 32927,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "046-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-82a276ad.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=715,fit=crop,trim=0;335.3023909985935;0;74.26160337552743/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 52575,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "047-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-6a06da02.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=817,fit=crop,trim=0;335.3023909985935;0;74.26160337552743/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 63078,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "048-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-ec094f60.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop,trim=0;335.3023909985935;0;74.26160337552743/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 60938,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "049-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-ffa6f0a5.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop,trim=0;553.9543057996485;0;123.72583479789103/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 13199,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "050-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-69c21d2d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop,trim=0;553.9543057996485;0;123.72583479789103/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 15081,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "051-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-d2bd223a.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop,trim=0;553.9543057996485;0;123.72583479789103/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 39048,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "052-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-1c431820.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop,trim=0;553.9543057996485;0;123.72583479789103/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 63931,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "053-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-3809e52c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop,trim=0;553.9543057996485;0;123.72583479789103/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 63931,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "054-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-39-17fd9ec8-ybn9azedk8tlqo8y-09a70f0c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop,trim=0;553.9543057996485;0;123.72583479789103/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.39_17fd9ec8-YbN9aZeDK8tlQO8Y.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 34215,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "055-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-f852b3f8.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 31553,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "056-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-17e2b6eb.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=248,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 13505,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "057-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-40607f49.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=496,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 43571,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "058-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-61290a36.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=651,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 70389,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "059-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-9dc0256a.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=744,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 91572,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "060-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-2e14ef2f.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 103506,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "061-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-e91de7d9.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 16846,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "062-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-15c540ca.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 19702,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "063-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-eb613d5e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 64273,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "064-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-c1fbbcb7.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 111584,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "065-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-c68aa680.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 125055,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "066-imagem-do-whatsapp-de-2024-06-10-a-s-21-43-25-1bbda658-m6ljvdo4ymudrqj7-be52568a.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop/m6LvyWx7PLu1EE8V/imagem-do-whatsapp-de-2024-06-10-a-s-21.43.25_1bbda658-m6LJvDo4yMuDRqJ7.jpg",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 54994,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "067-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-4326e10a.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop,trim=0;105.26315789473684;0;23.68421052631579/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 14868,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "068-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-7f488bd0.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=272,fit=crop,trim=0;105.26315789473684;0;23.68421052631579/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 9746,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "069-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-e4d26a99.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=544,fit=crop,trim=0;105.26315789473684;0;23.68421052631579/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 20790,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "070-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-307f613e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=715,fit=crop,trim=0;105.26315789473684;0;23.68421052631579/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 20790,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "071-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-0c7932cb.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=817,fit=crop,trim=0;105.26315789473684;0;23.68421052631579/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 20790,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "072-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-58cec8a2.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop,trim=0;105.26315789473684;0;23.68421052631579/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 20790,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "073-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-a0d997e4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop,trim=0;233.36653386454185;0;52.589641434262944/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 9389,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "074-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-19423891.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop,trim=0;233.36653386454185;0;52.589641434262944/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 10684,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "075-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-487abde2.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop,trim=0;233.36653386454185;0;52.589641434262944/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 16776,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "076-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-9975930e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop,trim=0;233.36653386454185;0;52.589641434262944/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 16776,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "077-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-25b6b50b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop,trim=0;233.36653386454185;0;52.589641434262944/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 16776,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "078-captura-de-tela-2024-07-31-125753-mk39d57xx5cgbpjv-83551ae1.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop,trim=0;233.36653386454185;0;52.589641434262944/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-125753-mk39D57xx5cGbpJv.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 16776,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "079-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-e4ff8c58.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 13992,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "080-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-46b1c16c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=248,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 8737,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "081-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-2d19646f.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=496,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 17658,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "082-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-7389536e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=651,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 21684,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "083-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-dd2595e4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=744,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 21684,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "084-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-773da82b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 21684,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "085-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-bd2fc1a1.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 9338,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "086-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-9b044382.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 10401,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "087-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-1ea39c4a.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 20050,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "088-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-3945eae1.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 21684,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "089-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-073e892d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 21684,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "090-captura-de-tela-2024-07-31-130031-yan9bzjy8esnry6g-ab7048df.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130031-Yan9Bzjy8eSnry6g.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 18656,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "091-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-de843a72.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop,trim=0;43.67491166077739;0;10.190812720848056/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 21964,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "092-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-c0ea8758.webp",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=272,fit=crop,trim=0;43.67491166077739;0;10.190812720848056/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/webp",
+      "bytes": 18802,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "093-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-8bb9f103.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=544,fit=crop,trim=0;43.67491166077739;0;10.190812720848056/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 32785,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "094-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-6d927dc3.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=715,fit=crop,trim=0;43.67491166077739;0;10.190812720848056/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 35786,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "095-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-5126481b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=817,fit=crop,trim=0;43.67491166077739;0;10.190812720848056/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 35786,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "096-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-574d0b61.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop,trim=0;43.67491166077739;0;10.190812720848056/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 35786,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "097-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-44e43fda.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop,trim=0;185.53642384105962;0;41.83664459161148/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 13884,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "098-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-f8c2e44d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop,trim=0;185.53642384105962;0;41.83664459161148/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 15655,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "099-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-7f56cec2.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop,trim=0;185.53642384105962;0;41.83664459161148/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 28691,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "100-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-54c6c0b8.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop,trim=0;185.53642384105962;0;41.83664459161148/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 28691,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "101-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-53c1adb1.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop,trim=0;185.53642384105962;0;41.83664459161148/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 28691,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "102-captura-de-tela-2024-07-31-130132-a0xvnrxg9qs1lxdg-335a5b84.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop,trim=0;185.53642384105962;0;41.83664459161148/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130132-A0xVNrxG9QS1lXDG.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 28691,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "103-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-f9ea7a07.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 20139,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "104-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-d04d861e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=248,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 10341,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "105-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-10f0e990.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=496,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 29905,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "106-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-ab8a97b8.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=651,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 48223,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "107-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-2dbbcdbc.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=744,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 50182,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "108-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-da6936a6.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 50182,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "109-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-5a044893.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 11917,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "110-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-7d5cf6c8.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 13640,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "111-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-bd1875c1.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 38895,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "112-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-a58717ae.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 50182,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "113-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-23fd797c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 50182,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "114-captura-de-tela-2024-07-31-130255-ybg4pyxqa8irpp3o-0555ed31.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130255-YBg4pyxQa8irPp3O.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 32981,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "115-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-232210bb.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop,trim=45.59813084112149;0;0;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 26650,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "116-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-3d8a8c7e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=272,fit=crop,trim=45.59813084112149;0;0;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 13887,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "117-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-6d75853e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=544,fit=crop,trim=45.59813084112149;0;0;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 45310,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "118-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-42507885.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=715,fit=crop,trim=45.59813084112149;0;0;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 68022,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "119-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-97404820.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=817,fit=crop,trim=45.59813084112149;0;0;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 68022,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "120-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-a78c698e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop,trim=45.59813084112149;0;0;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 68022,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "121-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-19faa1f3.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop,trim=0;119.88607594936708;0;26.156962025316453/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 14577,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "122-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-45c2af13.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop,trim=0;119.88607594936708;0;26.156962025316453/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 16795,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "123-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-d14887b5.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop,trim=0;119.88607594936708;0;26.156962025316453/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 63798,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "124-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-4698a9d4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop,trim=0;119.88607594936708;0;26.156962025316453/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 63798,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "125-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-68084740.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop,trim=0;119.88607594936708;0;26.156962025316453/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 63798,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "126-captura-de-tela-2024-07-31-130551-m7vkpkgzwdudz3oz-48ddfbcd.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop,trim=0;119.88607594936708;0;26.156962025316453/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130551-m7VKpkgZwDUDz3OZ.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 52437,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "127-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-4c8a7f15.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=529,h=400,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 24769,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "128-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-cdd0eaa7.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=248,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 12889,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "129-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-5036a4db.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=496,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 32346,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "130-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-629ed3dd.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=861,h=651,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 44829,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "131-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-32d8a7cc.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=744,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 48238,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "132-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-5866658c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1058,h=800,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 48553,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "133-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-00d4961e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=328,h=320,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 15811,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "134-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-12d933e0.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=351,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 17230,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "135-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-ba5ea3b2.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=702,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 41240,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "136-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-18733732.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=922,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 48553,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "137-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-fd12629c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1054,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 48553,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "138-captura-de-tela-2024-07-31-130815-yg29l5obqpigqyv5-f4cc2302.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=640,fit=crop/m6LvyWx7PLu1EE8V/captura-de-tela-2024-07-31-130815-Yg29l5ObQPIgQyv5.png",
+      "probableType": "projeto",
+      "contentType": "image/avif",
+      "bytes": 40148,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "139-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-ba6fd032.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 537185,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "140-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-9323b40d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 19232,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "141-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-77517096.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 75037,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "142-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-880e86a4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 129305,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "143-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-8319b927.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 169412,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "144-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-6b72d551.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 305062,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "145-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-a1d30940.webp",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=2880,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/webp",
+      "bytes": 1310522,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "146-unsplash-image-6r131nmpolu-ybnz88koo0cv9j7g-62e6a652.webp",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=3840,fit=crop/m6LvyWx7PLu1EE8V/unsplash-image-6r131nmpolu-YbNZ88KOo0CV9J7G.jpg",
+      "probableType": "desconhecido",
+      "contentType": "image/webp",
+      "bytes": 1804612,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "147-inserir-um-tatulo-a1ajkrvlblujoyae-407d17dc.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=94,h=69,fit=crop,trim=112.02127659574468;0;103.40425531914893;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 1828,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "148-inserir-um-tatulo-a1ajkrvlblujoyae-6ba75fd6.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=264,fit=crop,trim=112.02127659574468;0;103.40425531914893;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 5995,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "149-inserir-um-tatulo-a1ajkrvlblujoyae-981a2392.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=529,fit=crop,trim=112.02127659574468;0;103.40425531914893;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 11397,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "150-inserir-um-tatulo-a1ajkrvlblujoyae-5f1da005.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=694,fit=crop,trim=112.02127659574468;0;103.40425531914893;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 13374,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "151-inserir-um-tatulo-a1ajkrvlblujoyae-d22141ee.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=793,fit=crop,trim=112.02127659574468;0;103.40425531914893;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 13374,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "152-inserir-um-tatulo-a1ajkrvlblujoyae-1efad696.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=188,h=138,fit=crop,trim=112.02127659574468;0;103.40425531914893;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 3303,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "153-inserir-um-tatulo-a1ajkrvlblujoyae-147317c6.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=50,h=49,fit=crop,trim=16.2;0;0;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 1393,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "154-inserir-um-tatulo-a1ajkrvlblujoyae-9cb9c07c.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=353,fit=crop,trim=16.2;0;0;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 11127,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "155-inserir-um-tatulo-a1ajkrvlblujoyae-026f23dd.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=706,fit=crop,trim=16.2;0;0;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 21199,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "156-inserir-um-tatulo-a1ajkrvlblujoyae-c2ef2f7e.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=926,fit=crop,trim=16.2;0;0;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 38020,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "157-inserir-um-tatulo-a1ajkrvlblujoyae-c4a9f109.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=1058,fit=crop,trim=16.2;0;0;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 38020,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "158-inserir-um-tatulo-a1ajkrvlblujoyae-a778bef7.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=100,h=98,fit=crop,trim=16.2;0;0;0/m6LvyWx7PLu1EE8V/inserir-um-tatulo-A1aJKrvlblujoyae.png",
+      "probableType": "desconhecido",
+      "contentType": "image/avif",
+      "bytes": 2914,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "159-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-f4164d9d.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=191,h=83,fit=crop,trim=0;0;12.613636363636363;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 2188,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "160-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-05569ebd.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=156,fit=crop,trim=0;0;12.613636363636363;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 4636,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "161-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-1a971da1.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=313,fit=crop,trim=0;0;12.613636363636363;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 6528,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "162-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-e45cdb4b.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=411,fit=crop,trim=0;0;12.613636363636363;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 6528,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "163-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-28e67f52.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=469,fit=crop,trim=0;0;12.613636363636363;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 6528,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "164-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-6c6470c9.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=382,h=166,fit=crop,trim=0;0;12.613636363636363;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 4962,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "165-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-5f74fa34.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=231,h=99,fit=crop,trim=0;0;16.598130841121495;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 3226,
+      "foundIn": [
+        "img[src]",
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "166-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-bc712805.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=360,h=154,fit=crop,trim=0;0;16.598130841121495;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 4567,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "167-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-328d29e5.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=720,h=309,fit=crop,trim=0;0;16.598130841121495;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 6533,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "168-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-d55af0f4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=945,h=405,fit=crop,trim=0;0;16.598130841121495;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 6533,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "169-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-5266cde4.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,h=463,fit=crop,trim=0;0;16.598130841121495;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 6533,
+      "foundIn": [
+        "srcset"
+      ]
+    },
+    {
+      "fileName": "170-captura-de-tela-2024-06-16-122746-agbgkeqbbjhlvxle-3980004a.avif",
+      "originalUrl": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=462,h=198,fit=crop,trim=0;0;16.598130841121495;0/m6LvyWx7PLu1EE8V/captura-de-tela-2024-06-16-122746-AGBGkeqBBJhLVXLe.png",
+      "probableType": "logo",
+      "contentType": "image/avif",
+      "bytes": 6616,
+      "foundIn": [
+        "srcset"
+      ]
+    }
+  ]
+}
