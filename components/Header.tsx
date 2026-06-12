@@ -27,10 +27,10 @@ export default function Header() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-all duration-500 text-brand-cream",
+        "fixed inset-x-0 top-0 z-50 transition-all duration-500 text-brand-cream bg-brand-wine",
         (scrolled || isOpen)
-          ? "bg-[#1f1411]/95 backdrop-blur-md border-b border-brand-gold/15 shadow-soft py-0"
-          : "bg-transparent border-b border-transparent py-4"
+          ? "border-b border-brand-gold/15 shadow-soft py-0"
+          : "border-b border-transparent py-4"
       )}
     >
       <div className={cn("page-shell flex items-center justify-between gap-6 transition-all duration-500", (scrolled || isOpen) ? "h-20" : "h-24 lg:h-32")}>
@@ -104,7 +104,7 @@ export default function Header() {
             animate={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
             exit={shouldReduceMotion ? undefined : { opacity: 0, y: -12 }}
             transition={{ duration: shouldReduceMotion ? 0 : 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="border-t border-brand-gold/15 bg-brand-dark/96 shadow-soft lg:hidden"
+            className="border-t border-brand-gold/15 bg-brand-wine shadow-soft lg:hidden"
           >
             <nav aria-label="Menu principal mobile" className="page-shell flex flex-col py-6">
               {site.nav.map((item, index) => (

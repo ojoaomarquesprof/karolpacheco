@@ -5,7 +5,7 @@ import { site } from "@/data/site";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#1f1411] text-brand-cream border-t border-brand-gold/10">
+    <footer className="bg-brand-wine text-brand-cream border-t border-brand-gold/10">
       <div className="page-shell grid gap-12 py-16 md:grid-cols-[1.2fr_0.8fr_0.8fr] lg:py-20">
         <div>
           <Link href="/" className="inline-block transition-transform duration-300 hover:scale-[1.01]">
